@@ -374,3 +374,49 @@ html[data-theme='dark'] .recent-bar :is(select, input) { background: #2a2b38; co
    (the card is squeezed, so the glow moves behind the heading). Keep it soft. */
 html[data-theme='dark'] .featured__blob--1 { background: radial-gradient(circle at 40% 35%, rgba(174,184,247,.32), rgba(174,184,247,.12) 55%, transparent 70%); }
 html[data-theme='dark'] .featured__blob--2 { opacity: .45; }
+
+/* ---------- Launch screen on phones ----------
+   The grid column was sized by its widest unwrappable content (the one-line
+   wordmark and the header labels), so on a 360px phone it grew to ~420px and
+   the right edge was cut off. Pin the column to the screen width and size the
+   wordmark from the viewport (it is ~9.7× as wide as its font size). */
+.entry { grid-template-columns: minmax(0, 1fr); }
+.entry__name { font-size: min(var(--text-3xl), calc((100vw - 48px) / 9.8)); }
+.entry__welcome { max-width: min(46ch, 100%); overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .entry__top { flex-direction: column; align-items: center; gap: 6px; padding: var(--s4) var(--s4) 0; text-align: center; }
+  .entry__top .label { font-size: 10px; }
+  .entry__foot { flex-direction: column; align-items: center; gap: 6px; padding: var(--s4); text-align: center; }
+  .entry__center { padding: 0 var(--s4); gap: var(--s3); }
+  .entry__icon svg { width: min(168px, 38vw); height: auto; }
+  .entry__welcome { font-size: var(--text-base, 1rem); }
+}
+
+/* Home on small phones / large system text: the top bar and the six-item
+   bottom bar ran out of room at 320px. */
+@media (max-width: 720px) {
+  .welcome__bar { gap: var(--s2); }
+  .welcome__brand { min-width: 0; }
+  .welcome__wm { font-size: min(1rem, 4.6vw); }
+  .welcome__bar-right { flex: none; gap: 4px; }
+  .welcome__rail { gap: 0; padding-inline: 2px; }
+  .rail-item { min-width: 0; padding-inline: 0; }
+  .rail-item span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: min(11px, 3.3vw); }
+}
+
+/* Short screens (phones held sideways): let the launch and splash screens scroll
+   instead of cutting off their bottom, and make the big pieces smaller. */
+.entry, .splash { overflow-x: hidden; overflow-y: auto; }
+.entry { min-height: 100%; }
+@media (max-height: 560px) {
+  .entry__top, .entry__foot { padding-block: var(--s3); }
+  .entry__center { gap: var(--s2); padding-block: var(--s2); }
+  .entry__icon { margin-bottom: 0; }
+  .entry__icon svg { width: min(168px, 24vh); height: auto; }
+  .entry__halo { inset: -12px; }
+  .entry__name { font-size: min(var(--text-3xl), calc((100vw - 48px) / 9.8), 11vh); }
+  .entry__welcome { font-size: var(--text-base, 1rem); }
+  .splash { place-items: start center; }
+  .splash__card { min-height: 0; }
+  .splash__art { min-height: 200px; }
+}

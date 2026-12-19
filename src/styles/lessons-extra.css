@@ -479,3 +479,16 @@ button.chip[aria-pressed='false'] { background: var(--sheet); }
   .tg__bar { grid-template-columns: 1fr 1fr; }
   .tg__key { display: none; }
 }
+
+/* A plain 1fr column will not shrink below its content's natural width, so on
+   phones the tool picker and detail card grew past the screen. */
+@media (max-width: 900px) {
+  .tg__body, .tech { grid-template-columns: minmax(0, 1fr); }
+  .tg__bar { grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); }
+}
+@media (max-width: 480px) {
+  /* two columns when they fit, one column on the narrowest phones / large text */
+  .tg__bar { grid-template-columns: repeat(auto-fill, minmax(min(140px, 100%), 1fr)); }
+  .tg__tool { min-width: 0; }
+  .tg__name { overflow-wrap: break-word; }
+}

@@ -158,3 +158,10 @@
   .eui__mock { padding: 0 16px 16px; }
 }
 .edit__single { width: 100%; border-radius: 12px; cursor: zoom-in; display: block; }
+
+/* Same 1fr issue: the type specimen and its sliders pushed past a 320px screen. */
+@media (max-width: 900px) {
+  .spec, .audio, .inspector { grid-template-columns: minmax(0, 1fr); }
+  .spec__faces, .spec__try { min-width: 0; }
+  .spec__display { overflow-wrap: anywhere; }
+}
