@@ -28,8 +28,8 @@ export function AppProvider({ children }) {
     showPresenter: true,
     uiSounds: false, // audio is always off by default
     rightPanel: true,
-    light: false,
     ...(saved.settings || {}),
+    light: true, // every visit starts in light mode; the sun/moon toggle still switches for this visit
   });
   const [progress, setProgress] = useState({ visited: [], completed: [], ...(saved.progress || {}) });
 
