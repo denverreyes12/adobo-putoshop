@@ -43,5 +43,5 @@ export const PROJECT = {
     'Showcase multimedia elements — text, images, audio, video and animation — in a working website.',
   ],
   purpose: 'To give students a hands-on, explorable alternative to slides and handouts: a learning environment that itself demonstrates the multimedia and design concepts it teaches.',
-  acknowledgments: null, // e.g. 'Thanks to our instructor, …' — add your own
+  acknowledgments: 'Thank you to our COMP 017 – Multimedia instructor, Ma\'am Precious Vasquez for the guidance and feedback to this project.',
 };

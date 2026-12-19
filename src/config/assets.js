@@ -65,9 +65,8 @@ export const REDESIGN_PARTS = PARTS.map(([title, desc], i) => ({ n: i + 1, title
 
 /* ---- Optional narration / background audio (never autoplays) ---- */
 export const AUDIO = {
-  // e.g. asset('multimedia/audio/lesson-intro.mp3')
-  narration: null,
-  narrationTitle: 'Lesson narration (add your recording)',
+  narration: asset('multimedia/audio/narration.mp3'),
+  narrationTitle: 'Narration sample — recorded by Denver Reyes',
 };
 
 /* ---- Authentic Photoshop workspace screenshot for Lesson 02 ----
