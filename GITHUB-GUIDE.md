@@ -1,7 +1,7 @@
 # Putting Adobo PutoShop on GitHub
 
-This guide uploads the project to GitHub and publishes it as a free website with
-**GitHub Pages**, so anyone can open it on a phone, tablet or computer.
+This guide uploads the project to GitHub. The live website is hosted on **Vercel**,
+which rebuilds the site automatically every time you push to GitHub.
 
 You already have Git installed, and your Git name and email are set up, so you can
 skip any "install Git" steps you find elsewhere.
@@ -33,7 +33,7 @@ A 9-minute screen recording looks fine at about 60–90 MB. The easiest free too
 1. Sign up or sign in at github.com.
 2. Click **+** (top right) → **New repository**.
 3. Repository name: `adobo-putoshop`.
-4. Choose **Public**. GitHub Pages is free for public repositories.
+4. Choose **Public** or **Private** (Vercel works with both).
 5. **Do not** tick "Add a README", ".gitignore" or "license". The project already has them,
    and an extra first commit on GitHub makes the first push fail.
 6. Click **Create repository**. Keep that page open: it shows your repository's address,
@@ -93,21 +93,12 @@ page and your files are there.
 
 ---
 
-## Step 4 — Publish the website (GitHub Pages)
+## Step 4 — The live website (Vercel)
 
-The project already includes `.github/workflows/deploy.yml`, which builds the site and
-publishes it automatically. You only switch it on once:
-
-1. On your repository page, open **Settings** → **Pages** (left menu).
-2. Under **Build and deployment → Source**, choose **GitHub Actions**.
-3. Open the **Actions** tab. A run called **Deploy to GitHub Pages** appears. If none is
-   running, click it and press **Run workflow**.
-4. Wait for the green check (about 1–2 minutes).
-5. Your site is live at:
-
-   `https://YOUR-USERNAME.github.io/adobo-putoshop/`
-
-Open that link on your phone to try the mobile layout.
+The site is deployed with Vercel, connected to this GitHub repository. Vercel detects
+the Vite project by itself (build command `npm run build`, output folder `dist`).
+After each push, Vercel builds and publishes the new version within about a minute.
+You can see each build on your Vercel dashboard.
 
 ---
 
@@ -127,7 +118,7 @@ git commit -m "Describe what you changed"
 git push
 ```
 
-The website updates on its own about a minute after each push.
+Vercel updates the website on its own about a minute after each push.
 
 ---
 
@@ -152,5 +143,5 @@ time, run `git pull` to get the other person's latest changes.
 | `File ... is 1024.00 MB; this exceeds GitHub's file size limit of 100.00 MB` | The video wasn't shrunk, or the old one was committed first. Do Step 0, then run `git rm --cached public/assets/tutorial/tutorial-video/tutorial.mp4`, `git add .`, `git commit --amend --no-edit` and push again. |
 | `remote origin already exists` | You already connected it. To fix a typo, run `git remote set-url origin https://github.com/YOUR-USERNAME/adobo-putoshop.git`. |
 | `failed to push some refs` / `rejected` | GitHub has a commit you don't have (for example a README added on the website). Run `git pull --rebase origin main`, then `git push`. |
-| The site shows a blank page | Check the **Actions** tab for a red ✗ and open it to see the error. Make sure **Settings → Pages → Source** is **GitHub Actions**. |
+| The site shows a blank page | Open your Vercel dashboard, click the latest deployment and read the build log for the error. |
 | The video doesn't play on the live site | Check that the shrunk `tutorial.mp4` was pushed: open it in the repository's file list on GitHub. |
