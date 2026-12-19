@@ -15,7 +15,7 @@ export const CREATORS = [
     bio: 'Third-year BSIT student who loves where design meets code — from retro interfaces and poster edits to building things for the web.',
     description: 'Led the project: wrote most of the code for the site and created the Photoshop video tutorial and redesign challenge.',
     contributions: ['Website development', 'Video tutorial', 'Redesign challenge', 'Lesson content', 'Photo, poster and video edits'],
-    links: [],          // e.g. [{ label: 'Portfolio', url: 'https://…' }]
+    links: [{ label: 'LinkedIn', url: 'https://www.linkedin.com/in/denver-reyes-919b93322' }],
   },
   {
     id: 'jhayciel-santiago',
@@ -25,7 +25,7 @@ export const CREATORS = [
     bio: 'Third-year BSIT student with an eye for clean, friendly design.',
     description: 'Contributed to parts of the website, helping shape its content and look.',
     contributions: ['Website content', 'Design feedback'],
-    links: [],
+    links: [{ label: 'LinkedIn', url: 'https://www.linkedin.com/in/jhaycielsantiago' }],
   },
 ];
 
