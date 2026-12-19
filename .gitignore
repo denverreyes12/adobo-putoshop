@@ -1,0 +1,21 @@
+# Installed packages — rebuilt with `npm install`
+node_modules/
+
+# Build output — rebuilt with `npm run build` (GitHub Actions builds it for Pages)
+dist/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Word lock files (created while a .docx is open)
+~$*

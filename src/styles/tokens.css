@@ -1,0 +1,123 @@
+/* ==========================================================================
+   Adobo PutoShop — design tokens
+   Gen X Soft Club: powder-soft pastels, glossy chrome accents, deep-indigo ink.
+   Components never use raw hex; they read these variables.
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Cageroll';
+  src: url('../assets/fonts/Cageroll-Standard.otf') format('opentype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cageroll Cage';
+  src: url('../assets/fonts/Cageroll-Cage.otf') format('opentype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Protomo';
+  src: url('../assets/fonts/Protomo.otf') format('opentype');
+  font-display: swap;
+}
+/* Heavy (1.3 MB) halftone face — only the About page uses it, so browsers fetch it there only. */
+@font-face {
+  font-family: 'Synkopy';
+  src: url('../assets/fonts/Synkopy-Regular.otf') format('opentype');
+  font-display: swap;
+}
+
+:root {
+  /* ---- Primitive palette (brief values, lightly tuned) ---- */
+  --lavender: #c9b8f5;
+  --powder: #b9d8f2;
+  --baby-blue: #a9d8f5;
+  --pink: #f2c6da;
+  --aqua: #b8e4de;
+  --periwinkle: #aeb8f7;
+  --silver: #d9dce5;
+  --warm-white: #f7f4f1;
+  --deep-violet: #55517b;
+  --charcoal: #292b38;
+  --indigo-night: #151a4a; /* app-icon body, the "Photoshop navy" note */
+  --indigo: #2e3486;
+
+  /* ---- Semantic ---- */
+  --bg: #eeebf8;                 /* pasteboard behind the artboard */
+  --surface: #fbfaff;            /* panels */
+  --surface-2: #f4f2fb;          /* recessed wells inside panels */
+  --sheet: #ffffff;              /* the artboard where reading happens */
+  --ink: var(--charcoal);        /* body text, 14.8:1 on sheet */
+  --ink-2: var(--deep-violet);   /* secondary text, 7.4:1 on sheet */
+  --ink-3: #66628c;              /* tertiary/meta, 5.6:1 on sheet */
+  --line: #e3e0f0;
+  --line-strong: #cfcae6;
+
+  --accent: #4352cf;             /* interactive blue-violet; white text 6.1:1 */
+  --accent-hi: #5d6ae8;
+  --accent-ink: #2f3aa8;         /* links on white, 8.3:1 */
+  --accent-wash: #e8eaff;
+  --focus: #4352cf;
+
+  --tint-lavender: #f0ebfe;
+  --tint-pink: #fcedf4;
+  --tint-aqua: #e8f6f3;
+  --tint-blue: #e7f2fc;
+
+  --good: #1f7a5c;
+  --bad: #b3365c;
+
+  /* Glossy chrome — used on the app icon, creator badges, primary buttons only */
+  --chrome: linear-gradient(180deg, #ffffff 0%, #e6e8ef 45%, #c9cdda 55%, #eef0f6 100%);
+  --gloss: linear-gradient(180deg, rgba(255,255,255,.75) 0%, rgba(255,255,255,0) 55%);
+
+  /* ---- Type ---- */
+  --font-display: 'Cageroll', 'Figtree Variable', system-ui, sans-serif;
+  --font-outline: 'Cageroll Cage', 'Cageroll', sans-serif;
+  --font-label: 'Protomo', 'Figtree Variable', system-ui, sans-serif;
+  --font-halftone: 'Synkopy', 'Cageroll', sans-serif;
+  --font-body: 'Figtree Variable', 'Segoe UI', system-ui, sans-serif;
+
+  --text-xs: 0.8125rem;   /* 13 */
+  --text-sm: 0.9375rem;   /* 15 */
+  --text-md: 1.0625rem;   /* 17 — lesson body */
+  --text-lg: 1.25rem;
+  --text-xl: 1.625rem;
+  --text-2xl: clamp(1.9rem, 1.4rem + 1.6vw, 2.6rem);
+  --text-3xl: clamp(2.4rem, 1.6rem + 3vw, 4rem);
+
+  /* ---- Space (4px base) ---- */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px;
+  --s6: 32px; --s7: 48px; --s8: 64px; --s9: 96px;
+
+  /* ---- Shape & depth ---- */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --shadow-1: 0 1px 2px rgba(41, 43, 56, .06), 0 2px 6px -2px rgba(85, 81, 123, .12);
+  --shadow-2: 0 2px 4px rgba(41, 43, 56, .05), 0 12px 28px -10px rgba(85, 81, 123, .28);
+  --shadow-3: 0 4px 10px rgba(41, 43, 56, .06), 0 30px 60px -24px rgba(46, 52, 134, .38);
+  --inset-gloss: inset 0 1px 0 rgba(255, 255, 255, .9);
+
+  /* ---- Motion (Emil Kowalski curves) ---- */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --t-press: 140ms;
+  --t-fast: 180ms;
+  --t-med: 260ms;
+
+  /* ---- Layout ---- */
+  --topbar-h: 52px;
+  --statusbar-h: 34px;
+  --sidebar-w: 272px;
+  --rightpanel-w: 288px;
+  --measure: 70ch;
+}
+
+/* User-toggled reduced motion mirrors the OS preference */
+:root[data-motion='reduce'] {
+  --t-press: 0ms;
+  --t-fast: 0ms;
+  --t-med: 0ms;
+}

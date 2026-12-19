@@ -1,0 +1,22 @@
+{
+  "name": "adobo-putoshop",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Adobo PutoShop — an interactive multimedia learning environment for UI/UX Designing Using Adobe Photoshop (COMP 017 – Multimedia).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.3.1",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.3"
+  }
+}

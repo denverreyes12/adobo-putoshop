@@ -1,0 +1,529 @@
+WEBVTT
+
+1
+00:00:00.180 --> 00:00:06.100
+On August 11, 2020, someone at Citibank
+tried to send a routine payment. About
+
+2
+00:00:06.100 --> 00:00:09.100
+$7.8 million in interest —
+
+3
+00:00:09.820 --> 00:00:13.460
+money Revlon, the cosmetics
+company, owed to its lenders.
+
+4
+00:00:14.160 --> 00:00:17.840
+It was supposed to be boring.
+A Tuesday kind of task.
+
+5
+00:00:18.280 --> 00:00:23.780
+Instead, Citibank sent almost $900
+million. Not to one company —
+
+6
+00:00:23.940 --> 00:00:25.620
+to a whole group of lenders.
+
+7
+00:00:25.740 --> 00:00:29.520
+And when Citibank asked for it
+back, some of them said no.
+
+8
+00:00:30.360 --> 00:00:35.360
+Hundreds of millions of dollars, gone in a
+moment. And the money didn’t leave because
+
+9
+00:00:35.360 --> 00:00:38.240
+of a hacker, or a thief,
+or a market crash.
+
+10
+00:00:39.960 --> 00:00:41.820
+It left because of a screen.
+
+11
+00:00:42.440 --> 00:00:47.620
+To pay only the interest, the software
+expected the operator to tick three
+
+12
+00:00:47.620 --> 00:00:52.800
+different boxes, in fields with names
+like “principal,” “fund,” and “front.”
+
+13
+00:00:53.300 --> 00:00:54.660
+Only one was ticked.
+
+14
+00:00:54.900 --> 00:00:57.700
+The system read it as: send it all.
+
+15
+00:00:57.700 --> 00:01:02.020
+Three people reviewed the
+payment. All three approved it.
+
+16
+00:01:02.260 --> 00:01:05.860
+Every one of them believed the screen
+was saying something it wasn’t.
+
+17
+00:01:06.460 --> 00:01:11.120
+When the case reached court, the judge
+described the software as confusing —
+
+18
+00:01:11.500 --> 00:01:16.300
+the kind of system where doing the right
+thing took steps that were not obvious at all.
+
+19
+00:01:16.300 --> 00:01:19.500
+So here’s the question
+we want to answer today:
+
+20
+00:01:20.020 --> 00:01:25.880
+how does a single screen cost $900
+million? And how do designers make sure
+
+21
+00:01:25.880 --> 00:01:31.460
+it never happens? Hi, I’m Denver
+Reyes. And I’m Jhayciel Santiago.
+
+22
+00:01:31.460 --> 00:01:37.380
+And this is Adobo PutoShop — a
+course on UI/UX design using Adobe
+
+23
+00:01:37.380 --> 00:01:40.520
+Photoshop. Let’s figure it out. First,
+
+24
+00:02:11.010 --> 00:02:16.870
+two words people mix up all
+the time: UI and UX. UI —
+
+25
+00:02:16.870 --> 00:02:22.710
+user interface — is everything you
+can see and touch. The buttons. The
+
+26
+00:02:22.710 --> 00:02:25.630
+labels. The colors. The checkboxes.
+
+27
+00:02:26.210 --> 00:02:31.190
+UX — user experience — is everything
+that happens while you use it.
+
+28
+00:02:31.430 --> 00:02:32.650
+Can you finish your task?
+
+29
+00:02:33.010 --> 00:02:35.670
+Do you understand what will
+happen when you click?
+
+30
+00:02:35.950 --> 00:02:37.410
+How do you feel afterwards?
+
+31
+00:02:38.150 --> 00:02:45.470
+A screen can look great and still be
+confusing. Or look plain and work perfectly.
+
+32
+00:02:45.950 --> 00:02:48.130
+The Citibank screen failed at both.
+
+33
+00:02:48.530 --> 00:02:50.490
+The UI hid what mattered —
+
+34
+00:02:50.490 --> 00:02:55.950
+and the UX let three careful professionals
+walk straight into a mistake.
+
+35
+00:02:56.750 --> 00:02:59.410
+That’s the big idea of this whole course:
+
+36
+00:03:00.210 --> 00:03:01.990
+design is not a decoration.
+
+37
+00:03:02.830 --> 00:03:05.110
+It decides what people do.
+
+38
+00:03:06.090 --> 00:03:08.350
+So where do screens
+like this get designed?
+
+39
+00:03:08.690 --> 00:03:12.410
+For a lot of designers, the
+answer has been Adobe Photoshop.
+
+40
+00:03:12.730 --> 00:03:16.710
+It started in 1990 as a
+photo-editing program.
+
+41
+00:03:16.710 --> 00:03:22.330
+But as the web grew, designers started
+using it to draw entire websites and
+
+42
+00:03:22.330 --> 00:03:24.390
+apps, pixel by pixel.
+
+43
+00:03:25.570 --> 00:03:31.290
+Its workspace has five parts. The
+menu bar on top. The options bar,
+
+44
+00:03:31.290 --> 00:03:35.790
+which changes with whatever tool
+you pick. The toolbar on the left.
+
+45
+00:03:38.600 --> 00:03:43.700
+Panels on the right. And the canvas
+in the middle — your actual design.
+
+46
+00:03:44.160 --> 00:03:48.080
+The most important idea is layers.
+
+47
+00:03:48.080 --> 00:03:51.660
+Think of transparent sheets
+stacked on top of each other —
+
+48
+00:03:51.860 --> 00:03:55.300
+the background, the photo,
+the button, the text.
+
+49
+00:03:55.460 --> 00:03:58.220
+You can move or hide one
+without touching the others.
+
+50
+00:03:58.560 --> 00:04:03.940
+And artboards let you design the desktop
+and phone versions side by side, with
+
+51
+00:04:03.940 --> 00:04:05.720
+guides keeping everything lined up.
+
+52
+00:04:06.900 --> 00:04:11.840
+Photoshop has dozens of tools, but for
+interfaces you mostly need a handful.
+
+53
+00:04:11.840 --> 00:04:17.340
+Move to place things. Selection
+tools — Marquee, Lasso,
+
+54
+00:04:17.520 --> 00:04:23.440
+Quick Selection — to grab parts of an
+image. Shape and Type to build buttons and
+
+55
+00:04:23.440 --> 00:04:29.000
+text. The Pen for custom icons.
+And the Eyedropper to match colors
+
+56
+00:04:29.000 --> 00:04:29.800
+exactly.
+
+57
+00:04:31.040 --> 00:04:33.140
+And one rule that saves you hours:
+
+58
+00:04:33.480 --> 00:04:36.540
+build interface parts with
+shapes, not the brush.
+
+59
+00:04:36.540 --> 00:04:39.340
+A painted button is made of pixels —
+
+60
+00:04:39.600 --> 00:04:41.820
+make it bigger and it turns blurry.
+
+61
+00:04:42.220 --> 00:04:43.600
+A shape is vector —
+
+62
+00:04:43.860 --> 00:04:45.780
+it stays sharp at any size.
+
+63
+00:04:46.520 --> 00:04:51.900
+If the people who built that bank form
+had been sketching it in Photoshop, those
+
+64
+00:04:51.900 --> 00:04:55.820
+three checkboxes would have been a shape
+and a label away from being obvious.
+
+65
+00:04:57.400 --> 00:04:58.780
+Here’s something surprising.
+
+66
+00:04:59.500 --> 00:05:01.980
+Good designers don’t start with colors.
+
+67
+00:05:01.980 --> 00:05:05.160
+They start with questions.
+Who is this for?
+
+68
+00:05:05.360 --> 00:05:06.820
+What do they need to do?
+
+69
+00:05:06.980 --> 00:05:09.700
+What’s the worst thing that
+could actually go wrong?
+
+70
+00:05:10.580 --> 00:05:12.780
+Our course breaks it into twelve steps.
+
+71
+00:05:13.240 --> 00:05:15.100
+Define the purpose and the audience.
+
+72
+00:05:15.640 --> 00:05:17.160
+Research. Sketch.
+
+73
+00:05:17.560 --> 00:05:19.620
+Set up the artboard and the grid.
+
+74
+00:05:19.860 --> 00:05:25.140
+Then build the navigation, the
+components, the typography, and the color.
+
+75
+00:05:25.740 --> 00:05:28.760
+Organize your layers,
+get feedback, and export.
+
+76
+00:05:29.440 --> 00:05:31.480
+Notice step eleven: review.
+
+77
+00:05:31.980 --> 00:05:37.680
+Testing with real people is exactly how
+you catch a confusing checkbox — before it
+
+78
+00:05:37.680 --> 00:05:38.920
+costs anyone money.
+
+79
+00:05:39.860 --> 00:05:42.640
+So what exactly was
+wrong with that screen?
+
+80
+00:05:43.320 --> 00:05:48.400
+Design has principles for this — and
+the bank form broke almost all of them.
+
+81
+00:05:49.980 --> 00:05:54.080
+Visual hierarchy: the most important
+thing should be the most visible.
+
+82
+00:05:54.700 --> 00:05:58.800
+Here, a $900 million decision
+looked like every other field.
+
+83
+00:05:59.760 --> 00:06:05.600
+Clarity and simplicity: one clear choice
+— “pay interest only” — instead of
+
+84
+00:06:05.600 --> 00:06:06.620
+three cryptic boxes.
+
+85
+00:06:08.500 --> 00:06:11.680
+Consistency: similar things
+should look and behave the same.
+
+86
+00:06:12.660 --> 00:06:18.180
+Feedback: before sending, the screen should
+say, in plain words, “You are about to
+
+87
+00:06:18.180 --> 00:06:19.900
+send $900 million.”
+
+88
+00:06:21.320 --> 00:06:27.300
+User control and error prevention:
+big, unusual actions should ask “are
+
+89
+00:06:27.300 --> 00:06:29.220
+you sure?” — and be easy to undo.
+
+90
+00:06:29.960 --> 00:06:31.740
+And the basics still matter.
+
+91
+00:06:32.500 --> 00:06:34.680
+Contrast, so the text is readable.
+
+92
+00:06:35.200 --> 00:06:38.640
+Alignment and proximity, so
+related fields sit together.
+
+93
+00:06:39.560 --> 00:06:42.140
+Accessibility, so everyone can use it.
+
+94
+00:06:42.420 --> 00:06:43.960
+None of this is fancy.
+
+95
+00:06:44.500 --> 00:06:49.720
+Together, they’re the difference between a
+screen you can trust — and one that costs
+
+96
+00:06:49.720 --> 00:06:50.520
+you a fortune.
+
+97
+00:06:55.410 --> 00:06:58.430
+Designers fix screens
+faster with good habits.
+
+98
+00:06:58.430 --> 00:07:03.750
+Learn your keyboard shortcuts, name
+your layers, and group the parts that
+
+99
+00:07:03.750 --> 00:07:09.610
+belong together. Start with a
+few: V to move, T for type, U for
+
+100
+00:07:09.610 --> 00:07:15.010
+shapes, Ctrl+J to
+duplicate, Ctrl+G to group,
+
+101
+00:07:15.410 --> 00:07:18.650
+and Ctrl+T to transform.
+
+102
+00:07:19.990 --> 00:07:23.110
+The bigger trick is
+working non-destructively.
+
+103
+00:07:23.770 --> 00:07:27.430
+Masks hide parts of an image
+instead of erasing them.
+
+104
+00:07:27.950 --> 00:07:32.830
+Smart Objects let you resize and
+reuse elements without losing quality.
+
+105
+00:07:33.590 --> 00:07:38.850
+And well-named layer groups mean anyone
+on your team can understand your file.
+
+106
+00:07:39.870 --> 00:07:42.070
+It’s the same idea as the bank story:
+
+107
+00:07:43.230 --> 00:07:46.790
+make it hard to make an
+unrecoverable mistake.
+
+108
+00:07:49.260 --> 00:07:52.980
+So — how does a single
+screen cost $900 million?
+
+109
+00:07:52.980 --> 00:07:58.640
+Because every screen is a decision someone
+designed. Where the important thing
+
+110
+00:07:58.640 --> 00:08:04.520
+sits. What the labels say. What
+happens if you get it wrong.
+
+111
+00:08:04.520 --> 00:08:10.480
+That’s what this course is about. UI is
+the look; UX is the experience. Photoshop
+
+112
+00:08:10.480 --> 00:08:16.160
+gives you layers, artboards and the tools
+to build them. A workflow keeps you from
+
+113
+00:08:16.160 --> 00:08:21.860
+skipping the important questions. Principles
+turn guesses into decisions. And good
+
+114
+00:08:21.860 --> 00:08:24.500
+habits make your work faster and safer.
+
